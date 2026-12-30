@@ -19,4 +19,4 @@ ambiental e demográfica.
 
 ## Status
 
-Em desenvolvimento — v0.1.1
+Em desenvolvimento — v0.6.1
